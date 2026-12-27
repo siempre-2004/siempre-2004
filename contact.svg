@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="340" height="162" viewBox="0 0 340 162" fill="none">
+<title>Testing the separating axis with two diamonds</title>
+<defs><pattern id="grid" width="20" height="18" patternUnits="userSpaceOnUse"><circle cx="10" cy="9" r="1" fill="#82a660" opacity=".43"/></pattern></defs>
+<rect width="340" height="162" fill="url(#grid)"/>
+
+<style>
+.b{animation:move 8s linear infinite}
+.box{stroke:#94a597;stroke-width:1.55;stroke-dasharray:4 4;animation:overlap 8s linear infinite}
+.shape{stroke-width:2.5;stroke-linejoin:round;animation:hit 8s linear infinite}
+@keyframes move{0%,9%,91%,100%{transform:translateX(42px)}25%,36%,64%,75%{transform:translateX(0px)}47%,53%{transform:translateX(-44px)}}
+@keyframes overlap{0%,15.8%,84.2%,100%{stroke:#94a597}16%,84%{stroke:#da904f}}
+@keyframes hit{0%,41.9%,58.1%,100%{fill-opacity:.12}42%,58%{fill-opacity:.64}}
+</style>
+<g transform="translate(113 56)">
+ <rect class="box" x="-48" y="-36" width="96" height="72"/>
+ <path class="shape" stroke="#8eb769" fill="#8eb769" fill-opacity=".12" d="M0 -36 48 0 0 36 -48 0Z"/>
+ <path stroke="#8eb769" stroke-width="2.5" d="M-48 83H48"/>
+</g>
+<g transform="translate(185 92)">
+ <g class="b">
+  <rect class="box" x="-48" y="-36" width="96" height="72"/>
+  <path class="shape" fill="#e08a4d" stroke="#e08a4d" fill-opacity=".12" d="M0 -36 48 0 0 36 -48 0Z"/>
+  <path d="M-48 54H48" stroke="#e08a4d" stroke-width="2.5"/>
+ </g>
+</g>
+<style>@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+</svg>

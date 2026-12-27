@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="340" height="162" viewBox="0 0 340 162" fill="none">
+  <style>
+    .sheep{transform:translate(230px,99px);animation:run 11s linear infinite}
+    .wolf{transform:translate(283px,99px);animation:hunt 11s ease-in-out infinite}
+    .fleece{transform:scaleX(-1);animation:turn 11s linear infinite}
+    .pelt{animation:look 11s linear infinite}
+    .wool{animation:bounce .39s ease-in-out infinite alternate}
+    .stride{animation:step .22s ease-in-out infinite alternate}
+    .back{animation-direction:alternate-reverse}
+    .out{opacity:.42;animation:graze 11s ease-in-out infinite}
+    .home{animation:flee 11s ease-in-out infinite}
+    .line{stroke-dasharray:4 6;animation:trace .55s linear infinite}
+    .alarm{opacity:0;animation:alert 11s ease-out infinite}
+    @keyframes run{
+      0%,4%,100%{transform:translate(50px,99px)}
+      27%{transform:translate(224px,99px)}
+      28%{transform:translate(230px,93px)}
+      32%{transform:translate(230px,69px)}
+      33%{transform:translate(236px,63px)}
+      38%,47%{transform:translate(270px,63px)}
+      50%{transform:translate(236px,63px)}
+      51%{transform:translate(230px,69px)}
+      53%{transform:translate(230px,93px)}
+      54%{transform:translate(224px,99px)}
+      68%{transform:translate(76px,99px)}
+      69%{transform:translate(70px,105px)}
+      71%{transform:translate(70px,129px)}
+      72%{transform:translate(64px,135px)}
+      76%,87%{transform:translate(30px,135px)}
+      90%{transform:translate(45px,135px)}
+      91%{transform:translate(50px,130px)}
+      97%{transform:translate(50px,99px)}
+    }
+    @keyframes turn{0%,45%,85%,100%{transform:scaleX(1)}46%,84%{transform:scaleX(-1)}}
+    @keyframes hunt{
+      0%,30%,100%{transform:translate(365px,99px)}
+      46%{transform:translate(292px,99px)}
+      66%,73%{transform:translate(207px,99px)}
+      95%{transform:translate(365px,99px)}
+    }
+    @keyframes look{0%,71%,98%,100%{transform:scaleX(1)}72%,96%{transform:scaleX(-1)}}
+    @keyframes bounce{from{transform:translateY(.4px)}to{transform:translateY(-1.3px)}}
+    @keyframes step{from{transform:skewX(-11deg)}to{transform:skewX(11deg)}}
+    @keyframes graze{0%,43%,95%,100%{opacity:1}46%,89%{opacity:0}}
+    @keyframes flee{0%,44%,86%,100%{opacity:0}48%,78%{opacity:1}}
+    @keyframes trace{to{stroke-dashoffset:-10}}
+    @keyframes alert{0%,42%,51%,100%{opacity:0}44%,48%{opacity:1}}
+    @media(prefers-reduced-motion:reduce){*{animation:none!important}}
+  </style>
+  <defs>
+    <pattern id="grid" width="20" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="10" cy="9" r="1.25" fill="#82a660" opacity=".39"/>
+    </pattern>
+    <g id="stone">
+      <path d="M-9 4-6-5 2-8 9-2 8 5 1 8-7 7Z" fill="#7b8977"/>
+      <path d="M-9 4-6-5 2-8 6-4 0 1Z" fill="#bdc4a8"/>
+      <path d="M-9 4 0 1 6-4 2 4-7 7Z" fill="#99a48b"/>
+    </g>
+    <path id="tuft" d="M-5 1-8-4-3-2-2-8 1-2 6-6 4 1Z" fill="#82a660"/>
+  </defs>
+  <rect x="1" y="1" width="338" height="160" fill="url(#grid)"/>
+  <g opacity=".68">
+    <use href="#tuft" x="30" y="45"/><use href="#tuft" x="51" y="46"/>
+    <use href="#tuft" x="110" y="69"/><use href="#tuft" x="130" y="27"/>
+    <use href="#tuft" x="108" y="137"/><use href="#tuft" x="206" y="40"/>
+    <use href="#tuft" x="310" y="31"/><use href="#tuft" x="290" y="135"/>
+    <use href="#tuft" x="230" y="145"/>
+  </g>
+  <g transform="translate(170)">
+    <use href="#stone" y="9"/><use href="#stone" x="-2" y="27"/>
+    <use href="#stone" x="1" y="45"/><use href="#stone" x="2" y="63"/>
+    <use href="#stone" x="-1" y="81"/><use href="#stone" y="117"/>
+    <use href="#stone" x="-2" y="135"/><use href="#stone" x="1" y="153"/>
+  </g>
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <g class="out" stroke="#82a660">
+      <path class="line" stroke-width="3" d="M50 99H222Q230 99 230 91V71Q230 63 238 63H266"/>
+      <circle cx="270" cy="63" r="17" stroke-width="1.5" opacity=".65"/>
+    </g>
+    <g class="home" stroke="#d98146">
+      <path class="line" stroke-width="3" d="M270 63H238Q230 63 230 71V91Q230 99 222 99H78Q70 99 70 107V127Q70 135 62 135H30"/>
+      <circle cx="30" cy="135" r="18" stroke-width="2"/>
+    </g>
+    <g transform="translate(270 68) scale(1.48)"><use href="#tuft"/></g>
+    <g transform="translate(30 135)" stroke="#82a660" stroke-width="2.6">
+      <path d="M-12 0 0-10 12 0M-8-1V8H8V-1M0 8V3"/>
+    </g>
+    <g class="alarm" stroke="#d98146" stroke-width="3">
+      <path d="M265 44 263 37M273 43 276 35M281 47 287 42"/>
+    </g>
+    <g class="wolf">
+      <ellipse cy="10" rx="14" ry="3" fill="#657352" opacity=".24"/>
+      <g class="pelt">
+        <path class="stride" d="M-7 3-10 9M6 3 8 9" stroke="#8e5437" stroke-width="3.3"/>
+        <path d="M-18 0-13-4-13-11-8-6-5-9-4-5 7-4 11-1 18-5 16 1 11 4 5 4-3 5-9 3-14 3Z" fill="#d98146" stroke="#925335" stroke-width="1.3"/>
+        <path d="M-16 1-11 0-5 2-8 5-12 3Z" fill="#f3d9aa"/>
+        <path d="M-4-5 6-4 9-2 1-1Z" fill="#ad603d"/>
+        <circle cx="-11" cy="-2" r="1.25" fill="#382e2a"/>
+        <circle cx="-17" r="1.45" fill="#382e2a"/>
+      </g>
+    </g>
+    <g class="sheep">
+      <ellipse cy="10" rx="14" ry="3" fill="#657352" opacity=".24"/>
+      <g class="fleece" stroke="#4a5541">
+        <path class="stride back" d="M-8 4V10M4 4V10" stroke-width="3.4"/>
+        <g class="wool">
+          <path d="M-12 3C-18 2-17-5-12-5Q-11-11-5-9Q0-14 5-9Q12-10 12-3L9 4Q6 10 0 7Q-5 10-8 7Q-13 8-12 3Z" fill="#fff1d2" stroke-width="1.65"/>
+          <path d="M-10 2Q-8 5-5 3Q-3 6 1 4" stroke="#ddcdaa" stroke-width="1.8"/>
+          <path d="M7-5Q11-8 14-4L16 1Q16 6 10 5Q6 5 6 0L3-4Z" fill="#49523f" stroke-width="1.3"/>
+          <circle cx="12" cy="-1" r="1.3" fill="#fff5da" stroke="none"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
