@@ -1,27 +1,91 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="340" height="162" viewBox="0 0 340 162" fill="none">
-<title>Testing the separating axis with two diamonds</title>
-<defs><pattern id="grid" width="20" height="18" patternUnits="userSpaceOnUse"><circle cx="10" cy="9" r="1" fill="#82a660" opacity=".43"/></pattern></defs>
-<rect width="340" height="162" fill="url(#grid)"/>
-
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360" height="180" viewBox="0 0 360 180" fill="none">
+<title>AABB overlap and separation along the normal of a diamond edge</title>
 <style>
-.b{animation:move 8s linear infinite}
-.box{stroke:#94a597;stroke-width:1.55;stroke-dasharray:4 4;animation:overlap 8s linear infinite}
-.shape{stroke-width:2.5;stroke-linejoin:round;animation:hit 8s linear infinite}
-@keyframes move{0%,9%,91%,100%{transform:translateX(42px)}25%,36%,64%,75%{transform:translateX(0px)}47%,53%{transform:translateX(-44px)}}
-@keyframes overlap{0%,15.8%,84.2%,100%{stroke:#94a597}16%,84%{stroke:#da904f}}
-@keyframes hit{0%,41.9%,58.1%,100%{fill-opacity:.12}42%,58%{fill-opacity:.64}}
+.move{animation:move 8s linear infinite}
+.plane{animation:plane 8s linear infinite}
+.span{animation:span 8s linear infinite}
+.bounds{stroke:#f09641;animation:boxes 8s linear infinite}
+.hit{opacity:0;animation:hit 8s linear infinite}
+.split{opacity:1;animation:apart 8s linear infinite}
+.cut{stroke-dasharray:4 4;animation:ruler .9s linear infinite}
+.flicker{animation:shine 3s ease-in-out infinite alternate}
+@keyframes shine{0%,10%{opacity:.13}70%,100%{opacity:.62}}
+@keyframes ruler{to{stroke-dashoffset:-8}}
+@keyframes move{0%{transform:translateX(0px)}7%{transform:translateX(0px)}22%{transform:translateX(60px)}29%{transform:translateX(60px)}39%{transform:translateX(20px)}58%{transform:translateX(-56px)}63%{transform:translateX(-56px)}77%{transform:translateX(0px)}81%{transform:translateX(0px)}91%{transform:translateX(40px)}100%{transform:translateX(0px)}}
+@keyframes plane{0%{transform:translateX(0px)}7%{transform:translateX(0px)}22%{transform:translateX(30px)}29%{transform:translateX(30px)}39%{transform:translateX(10px)}58%{transform:translateX(-28px)}63%{transform:translateX(-28px)}77%{transform:translateX(0px)}81%{transform:translateX(0px)}91%{transform:translateX(20px)}100%{transform:translateX(0px)}}
+@keyframes span{0%{transform:scaleX(1)}7%{transform:scaleX(1)}22%{transform:scaleX(3)}29%{transform:scaleX(3)}39%{transform:scaleX(1.6667)}58%{transform:scaleX(-0.8667)}63%{transform:scaleX(-0.8667)}77%{transform:scaleX(1)}81%{transform:scaleX(1)}91%{transform:scaleX(2.3333)}100%{transform:scaleX(1)}}
+@keyframes boxes{0%{stroke:#f09641}13.49%{stroke:#f09641}13.5%{stroke:#7b9b8a}37.49%{stroke:#7b9b8a}37.5%{stroke:#f09641}87.49%{stroke:#f09641}87.5%{stroke:#7b9b8a}94.14%{stroke:#7b9b8a}94.15%{stroke:#f09641}100%{stroke:#f09641}}
+@keyframes hit{0%{opacity:0}51.49%{opacity:0}51.5%{opacity:1}69.49%{opacity:1}69.5%{opacity:0}100%{opacity:0}}
+@keyframes apart{0%{opacity:1}51.49%{opacity:1}51.5%{opacity:0}69.49%{opacity:0}69.5%{opacity:1}100%{opacity:1}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
 </style>
-<g transform="translate(113 56)">
- <rect class="box" x="-48" y="-36" width="96" height="72"/>
- <path class="shape" stroke="#8eb769" fill="#8eb769" fill-opacity=".12" d="M0 -36 48 0 0 36 -48 0Z"/>
- <path stroke="#8eb769" stroke-width="2.5" d="M-48 83H48"/>
+<defs>
+<pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="7" cy="7" r="1" fill="#709680" opacity=".39"/></pattern>
+<path id="rhomb" d="M-56 0 0-42 56 0 0 42Z"/>
+<g id="facet">
+  <path d="M-56 0 0-42 -12-18 -29 0Z" fill="#fff5c3" opacity=".64"/>
+  <path d="M-12-18 0-42 56 0 12-18Z" fill="#fff6ca" opacity=".35"/>
+  <path d="M-56 0 -29 0 0 42Z" fill="#23392b" opacity=".45"/>
+  <path d="M-29 0 -12 18 12 18 0 42Z" fill="#123836" opacity=".75"/>
+  <path d="M12 18 29 0 56 0 0 42Z" fill="#172c2a" opacity=".48"/>
+  <path d="M-29 0 -12-18 12-18 29 0 12 18 -12 18Z" fill="#203634" opacity=".49"/>
+  <path d="M-29 0 -12-18 12-18 29 0 12 18 -12 18ZM-56 0H-29M29 0H56M-12-18 0-42 12-18M-12 18 0 42 12 18" stroke="#f8ffe3" stroke-width=".95" opacity=".65"/>
+  <path d="M-10 0 0-8 10 0 0 8Z" fill="#162927" stroke="#fff4cc" stroke-width="1.75"/>
+  <path d="M-4 0 0-3 4 0 0 3Z" fill="#fff4cc"/>
+  <path d="M-49-4 -28-20M-21-26 -9-35" stroke="#fffde6" stroke-width="2.6"/>
 </g>
-<g transform="translate(185 92)">
- <g class="b">
-  <rect class="box" x="-48" y="-36" width="96" height="72"/>
-  <path class="shape" fill="#e08a4d" stroke="#e08a4d" fill-opacity=".12" d="M0 -36 48 0 0 36 -48 0Z"/>
-  <path d="M-48 54H48" stroke="#e08a4d" stroke-width="2.5"/>
+<g id="bounds">
+  <rect x="-56" y="-42" width="112" height="84" stroke-dasharray="4 4" stroke-width="1.5" opacity=".77"/>
+  <path d="M-56-34V-42H-48M48-42H56V-34M56 34V42H48M-48 42H-56V34" stroke-width="2.8"/>
+</g>
+<clipPath id="insideA"><path d="M48 55 104 13 160 55 104 97Z"/></clipPath>
+<g id="spark" fill="#fff6c4"><path d="M0-8 1.7-2 7 0 1.7 2 0 8-1.7 2-7 0-1.7-2Z"/></g>
+</defs>
+<g transform="translate(15 0)"><path fill="url(#dots)" d="M37 0H341V176H37Z"/>
+<g stroke="#709680" stroke-width="1.25" opacity=".72">
+  <path d="M17 8V144M13 16H21M13 139H21M40 172H327M48 168V176M318 168V176"/>
+  <path d="M12 13 17 8 22 13M322 167 327 172 322 177"/>
+  <path d="M9 34H17M9 55H17M9 76H17M9 97H17M9 118H17M76 172V178M104 172V178M132 172V178M160 172V178M188 172V178M216 172V178M244 172V178M272 172V178M300 172V178" opacity=".63"/>
+</g>
+<g stroke="#578665" stroke-width="1.2" stroke-dasharray="2 4" opacity=".72">
+ <path d="M24 13H48V152M24 97H160V152"/>
+ <path d="M32 55H134M32 139H134" stroke="#d27936"/>
+ <g class="move" stroke="#d27936"><path d="M134 139V162M246 139V162"/></g>
+</g>
+<g stroke-width="4.3" stroke-linecap="round">
+ <path stroke="#71a04e" d="M25 13V97 M48 153H160"/>
+ <path stroke="#df7838" d="M34 55V139"/><path class="move" stroke="#df7838" d="M134 162H246"/>
+</g>
+<g stroke-linejoin="round"><g transform="translate(104 55)">
+ <use xlink:href="#bounds" class="bounds"/>
+ <use xlink:href="#rhomb" fill="#89c863" stroke="#376443" stroke-width="3"/>
+ <use xlink:href="#facet"/>
+ <use xlink:href="#rhomb" stroke="#bce979" stroke-width="1.6"/>
+ <path d="M0 42 56 0" stroke="#deffab" stroke-width="3"/>
+ <use xlink:href="#spark" x="-26" y="-20" class="flicker"/>
+</g>
+<g class="move"><g transform="translate(190 97)">
+ <use xlink:href="#bounds" class="bounds"/>
+ <use xlink:href="#rhomb" fill="#ec8841" stroke="#894323" stroke-width="3"/>
+ <use xlink:href="#facet"/>
+ <use xlink:href="#rhomb" stroke="#ffb065" stroke-width="1.5"/>
+ <path d="M-56 0 0-42" stroke="#ffe0a0" stroke-width="3"/>
+ <use xlink:href="#spark" x="30" y="-19" class="flicker"/>
+</g></g>
+</g>
+<g clip-path="url(#insideA)"><g class="move"><use xlink:href="#rhomb" x="190" y="97" fill="#ffe59a" stroke="#fff7c0" stroke-width="2"/></g></g>
+<g class="plane"><g transform="translate(147 76) rotate(53.130102)">
+ <g class="split">
+  <path d="M0-81V81" stroke="#344f46" stroke-width="3.3" opacity=".84"/>
+  <path class="cut" d="M0-81V81" stroke="#deeabf" stroke-width="1.65"/>
+  <path d="M-3.5-75 0-83 3.5-75M-3.5 75 0 83 3.5 75" stroke="#56775f" stroke-width="1.8"/>
+  <g class="span"><path d="M-9 0H9" stroke="#374d42" stroke-width="4"/><path d="M-9 0H9" stroke="#dafa81" stroke-width="2.25"/></g>
  </g>
-</g>
-<style>@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+ <g class="hit">
+  <circle r="20" fill="#ffb53d" opacity=".19"/>
+  <circle r="13" stroke="#ffe599" stroke-width="2" stroke-dasharray="5 6"/>
+  <path d="M0-17V-30M0 17V30M12-12 19-19M-12 12-19 19M12 12 20 20M-12-12-20-20" stroke="#ffcb5b" stroke-width="3"/>
+  <use xlink:href="#spark"/>
+ </g>
+</g></g></g>
 </svg>

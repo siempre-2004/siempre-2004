@@ -2,48 +2,60 @@
 
 ### Zhehan Hu &nbsp; 胡哲瀚
 
-I studied game design at Uppsala University.
+I studied game design and programming at Uppsala University. These days I’m building a game set in Kaifeng in 1119.
 
-In a playtest of [Echoes of Silence](https://siempre-2004.github.io/projects/echoes-of-silence.html), people kept walking past a letter on the floor. We moved it under a lamp.
+Lately, a lot of level design has meant riding the same horse around the same corner to see how much room it needs.
 
-[Portfolio ↗](https://siempre-2004.github.io/) &nbsp; · &nbsp; [Arcade controllers](https://siempre-2004.github.io/projects/arcade.html) &nbsp; · &nbsp; [Mesh editing](https://github.com/siempre-2004/curve-guided-mesh-editing)
+[Portfolio](https://siempre-2004.github.io/) &nbsp; · &nbsp; [Games you can play](https://siempre-2004.github.io/#game-lab) &nbsp; · &nbsp; [The fishing rod we built](https://siempre-2004.github.io/projects/arcade.html)
 
 <img src="./trail.svg" width="100%" alt="">
 
-### C++ &amp; raylib
+<a href="https://siempre-2004.github.io/projects/mesh-editing.html"><img align="right" width="39%" src="./mesh.svg" alt="The mesh follows a guide as it changes from a ridge to a wave."></a>
+
+### Curve-guided mesh editing
+
+I pulled one row of vertices up by **0.30**. A few rows away, the surface rose by **0.42**.
+
+Select **Try an overshoot**, then switch from Laplacian bending to edge tension. Watch where the peak goes.
+
+[Edit the mesh](https://siempre-2004.github.io/projects/mesh-editing.html) · [Python solver](https://github.com/siempre-2004/curve-guided-mesh-editing/blob/main/mesh.py) · [Fork](https://github.com/siempre-2004/curve-guided-mesh-editing/fork)
+
+<br clear="both">
+
+### Game systems &nbsp; · &nbsp; C++ &amp; raylib
 
 <details open>
-<summary><b>AI Prairie</b> &nbsp; · &nbsp; Bring the wolf closer</summary>
+<summary><b>AI Prairie</b> &nbsp; · &nbsp; A* pathfinding</summary>
 
-<a href="https://siempre-2004.github.io/projects/ai-prairie.html"><img align="right" width="32%" src="./field.svg" alt="The sheep runs through a gap in the rocks to reach shelter."></a>
+<a href="https://siempre-2004.github.io/?scene=prairie#game-lab"><img align="right" width="37%" src="./field.svg" alt="A sheep takes a new route past the wolf and through a gap in the rocks."></a>
 
-The sheep was on its way to the grass. Now it needs a way home through the gap in the rocks.
+Bring the wolf closer while the sheep is looking for grass. The lit squares show which cells A* explored on the way back to shelter.
 
-[Play](https://siempre-2004.github.io/projects/ai-prairie.html) · [Change the meadow in C++](https://github.com/siempre-2004/EcoSystem_VisualStudio#what-if-the-sheep-started-with-more-grass) · [Fork](https://github.com/siempre-2004/EcoSystem_VisualStudio/fork)
-
-<br clear="both">
-</details>
-
-<details>
-<summary><b>Polygon collisions</b> &nbsp; · &nbsp; Move the diamonds together</summary>
-
-<a href="https://siempre-2004.github.io/projects/mini-games.html"><img align="right" width="32%" src="./contact.svg" alt="Two bounding boxes overlap before their diamonds touch."></a>
-
-The boxes overlap first. How much farther can you move the orange diamond before the edges touch?
-
-[Move the slider](https://siempre-2004.github.io/projects/mini-games.html) · [Try squares in C++](https://github.com/siempre-2004/PolyCollision_VisualStudio#start-with-squares) · [Fork](https://github.com/siempre-2004/PolyCollision_VisualStudio/fork)
+[Move the wolf](https://siempre-2004.github.io/?scene=prairie#game-lab) · [Change the meadow](https://github.com/siempre-2004/EcoSystem_VisualStudio#what-if-the-sheep-started-with-more-grass) · [Fork](https://github.com/siempre-2004/EcoSystem_VisualStudio/fork)
 
 <br clear="both">
 </details>
 
 <details>
-<summary><b>SkyTiles</b> &nbsp; · &nbsp; Pan across a million tiles</summary>
+<summary><b>Polygon collisions</b> &nbsp; · &nbsp; Separating axis theorem</summary>
 
-<a href="https://siempre-2004.github.io/projects/skytiles.html#tile-lab"><img align="right" width="32%" src="./viewport.svg" alt="A camera moves over a tile map. Only the tiles in view light up."></a>
+<a href="https://siempre-2004.github.io/?scene=collision#game-lab"><img align="right" width="37%" src="./contact.svg" alt="The bounding boxes overlap before the two diamonds touch."></a>
 
-Switch from 32 × 32 to 1024 × 1024. The map grows, but how many tiles can the camera see?
+Drag the orange diamond until the boxes overlap but there’s still a gap between the two projections. One test reports a hit. The other lets you keep moving.
 
-[Move the camera](https://siempre-2004.github.io/projects/skytiles.html#tile-lab) · [Slow it down in C++](https://github.com/siempre-2004/SkyTiles_VisualStudio#a-slower-camera) · [Fork](https://github.com/siempre-2004/SkyTiles_VisualStudio/fork)
+[Drag the diamond](https://siempre-2004.github.io/?scene=collision#game-lab) · [Try squares](https://github.com/siempre-2004/PolyCollision_VisualStudio#start-with-squares) · [Fork](https://github.com/siempre-2004/PolyCollision_VisualStudio/fork)
+
+<br clear="both">
+</details>
+
+<details>
+<summary><b>SkyTiles</b> &nbsp; · &nbsp; Viewport culling</summary>
+
+<a href="https://siempre-2004.github.io/?scene=skytiles#game-lab"><img align="right" width="37%" src="./viewport.svg" alt="Only tiles inside the moving camera are lit."></a>
+
+Move the camera over the river and turn on culling. Compare the number of tiles drawn with the number you can see.
+
+[Pan the map](https://siempre-2004.github.io/?scene=skytiles#game-lab) · [Slow the camera](https://github.com/siempre-2004/SkyTiles_VisualStudio#a-slower-camera) · [Fork](https://github.com/siempre-2004/SkyTiles_VisualStudio/fork)
 
 <br clear="both">
 </details>
@@ -55,7 +67,7 @@ Four people sat down to eat at Fengle Tavern. Why does the bill say eight?
 <details>
 <summary>Where would you start?</summary>
 
-I'd talk to Suqiu. She served the tea.
+I’d talk to Suqiu. She served the tea.
 
 [![Bianjing, 1119 · Pencil study of the main street leading to the city gate](./bianjing-study.webp)](https://siempre-2004.github.io/#in-progress)
 

@@ -1,115 +1,112 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="340" height="162" viewBox="0 0 340 162" fill="none">
-  <style>
-    .sheep{transform:translate(230px,99px);animation:run 11s linear infinite}
-    .wolf{transform:translate(283px,99px);animation:hunt 11s ease-in-out infinite}
-    .fleece{transform:scaleX(-1);animation:turn 11s linear infinite}
-    .pelt{animation:look 11s linear infinite}
-    .wool{animation:bounce .39s ease-in-out infinite alternate}
-    .stride{animation:step .22s ease-in-out infinite alternate}
-    .back{animation-direction:alternate-reverse}
-    .out{opacity:.42;animation:graze 11s ease-in-out infinite}
-    .home{animation:flee 11s ease-in-out infinite}
-    .line{stroke-dasharray:4 6;animation:trace .55s linear infinite}
-    .alarm{opacity:0;animation:alert 11s ease-out infinite}
-    @keyframes run{
-      0%,4%,100%{transform:translate(50px,99px)}
-      27%{transform:translate(224px,99px)}
-      28%{transform:translate(230px,93px)}
-      32%{transform:translate(230px,69px)}
-      33%{transform:translate(236px,63px)}
-      38%,47%{transform:translate(270px,63px)}
-      50%{transform:translate(236px,63px)}
-      51%{transform:translate(230px,69px)}
-      53%{transform:translate(230px,93px)}
-      54%{transform:translate(224px,99px)}
-      68%{transform:translate(76px,99px)}
-      69%{transform:translate(70px,105px)}
-      71%{transform:translate(70px,129px)}
-      72%{transform:translate(64px,135px)}
-      76%,87%{transform:translate(30px,135px)}
-      90%{transform:translate(45px,135px)}
-      91%{transform:translate(50px,130px)}
-      97%{transform:translate(50px,99px)}
-    }
-    @keyframes turn{0%,45%,85%,100%{transform:scaleX(1)}46%,84%{transform:scaleX(-1)}}
-    @keyframes hunt{
-      0%,30%,100%{transform:translate(365px,99px)}
-      46%{transform:translate(292px,99px)}
-      66%,73%{transform:translate(207px,99px)}
-      95%{transform:translate(365px,99px)}
-    }
-    @keyframes look{0%,71%,98%,100%{transform:scaleX(1)}72%,96%{transform:scaleX(-1)}}
-    @keyframes bounce{from{transform:translateY(.4px)}to{transform:translateY(-1.3px)}}
-    @keyframes step{from{transform:skewX(-11deg)}to{transform:skewX(11deg)}}
-    @keyframes graze{0%,43%,95%,100%{opacity:1}46%,89%{opacity:0}}
-    @keyframes flee{0%,44%,86%,100%{opacity:0}48%,78%{opacity:1}}
-    @keyframes trace{to{stroke-dashoffset:-10}}
-    @keyframes alert{0%,42%,51%,100%{opacity:0}44%,48%{opacity:1}}
-    @media(prefers-reduced-motion:reduce){*{animation:none!important}}
-  </style>
-  <defs>
-    <pattern id="grid" width="20" height="18" patternUnits="userSpaceOnUse">
-      <circle cx="10" cy="9" r="1.25" fill="#82a660" opacity=".39"/>
-    </pattern>
-    <g id="stone">
-      <path d="M-9 4-6-5 2-8 9-2 8 5 1 8-7 7Z" fill="#7b8977"/>
-      <path d="M-9 4-6-5 2-8 6-4 0 1Z" fill="#bdc4a8"/>
-      <path d="M-9 4 0 1 6-4 2 4-7 7Z" fill="#99a48b"/>
-    </g>
-    <path id="tuft" d="M-5 1-8-4-3-2-2-8 1-2 6-6 4 1Z" fill="#82a660"/>
-  </defs>
-  <rect x="1" y="1" width="338" height="160" fill="url(#grid)"/>
-  <g opacity=".68">
-    <use href="#tuft" x="30" y="45"/><use href="#tuft" x="51" y="46"/>
-    <use href="#tuft" x="110" y="69"/><use href="#tuft" x="130" y="27"/>
-    <use href="#tuft" x="108" y="137"/><use href="#tuft" x="206" y="40"/>
-    <use href="#tuft" x="310" y="31"/><use href="#tuft" x="290" y="135"/>
-    <use href="#tuft" x="230" y="145"/>
-  </g>
-  <g transform="translate(170)">
-    <use href="#stone" y="9"/><use href="#stone" x="-2" y="27"/>
-    <use href="#stone" x="1" y="45"/><use href="#stone" x="2" y="63"/>
-    <use href="#stone" x="-1" y="81"/><use href="#stone" y="117"/>
-    <use href="#stone" x="-2" y="135"/><use href="#stone" x="1" y="153"/>
-  </g>
-  <g stroke-linejoin="round" stroke-linecap="round">
-    <g class="out" stroke="#82a660">
-      <path class="line" stroke-width="3" d="M50 99H222Q230 99 230 91V71Q230 63 238 63H266"/>
-      <circle cx="270" cy="63" r="17" stroke-width="1.5" opacity=".65"/>
-    </g>
-    <g class="home" stroke="#d98146">
-      <path class="line" stroke-width="3" d="M270 63H238Q230 63 230 71V91Q230 99 222 99H78Q70 99 70 107V127Q70 135 62 135H30"/>
-      <circle cx="30" cy="135" r="18" stroke-width="2"/>
-    </g>
-    <g transform="translate(270 68) scale(1.48)"><use href="#tuft"/></g>
-    <g transform="translate(30 135)" stroke="#82a660" stroke-width="2.6">
-      <path d="M-12 0 0-10 12 0M-8-1V8H8V-1M0 8V3"/>
-    </g>
-    <g class="alarm" stroke="#d98146" stroke-width="3">
-      <path d="M265 44 263 37M273 43 276 35M281 47 287 42"/>
-    </g>
-    <g class="wolf">
-      <ellipse cy="10" rx="14" ry="3" fill="#657352" opacity=".24"/>
-      <g class="pelt">
-        <path class="stride" d="M-7 3-10 9M6 3 8 9" stroke="#8e5437" stroke-width="3.3"/>
-        <path d="M-18 0-13-4-13-11-8-6-5-9-4-5 7-4 11-1 18-5 16 1 11 4 5 4-3 5-9 3-14 3Z" fill="#d98146" stroke="#925335" stroke-width="1.3"/>
-        <path d="M-16 1-11 0-5 2-8 5-12 3Z" fill="#f3d9aa"/>
-        <path d="M-4-5 6-4 9-2 1-1Z" fill="#ad603d"/>
-        <circle cx="-11" cy="-2" r="1.25" fill="#382e2a"/>
-        <circle cx="-17" r="1.45" fill="#382e2a"/>
-      </g>
-    </g>
-    <g class="sheep">
-      <ellipse cy="10" rx="14" ry="3" fill="#657352" opacity=".24"/>
-      <g class="fleece" stroke="#4a5541">
-        <path class="stride back" d="M-8 4V10M4 4V10" stroke-width="3.4"/>
-        <g class="wool">
-          <path d="M-12 3C-18 2-17-5-12-5Q-11-11-5-9Q0-14 5-9Q12-10 12-3L9 4Q6 10 0 7Q-5 10-8 7Q-13 8-12 3Z" fill="#fff1d2" stroke-width="1.65"/>
-          <path d="M-10 2Q-8 5-5 3Q-3 6 1 4" stroke="#ddcdaa" stroke-width="1.8"/>
-          <path d="M7-5Q11-8 14-4L16 1Q16 6 10 5Q6 5 6 0L3-4Z" fill="#49523f" stroke-width="1.3"/>
-          <circle cx="12" cy="-1" r="1.3" fill="#fff5da" stroke="none"/>
-        </g>
-      </g>
-    </g>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360" height="180" viewBox="0 0 360 180" fill="none">
+<title>A sheep reroutes through the mountain pass as a wolf approaches</title>
+<style>
+.runner{animation:run 10s linear infinite}
+@keyframes run{0%{transform:translate(0px,0px)}3%{transform:translate(0px,0px)}5%{transform:translate(0px,0px)}11%{transform:translate(0px,-60px)}15%{transform:translate(40px,-60px)}26%{transform:translate(40px,-60px)}30%{transform:translate(0px,-60px)}36%{transform:translate(0px,0px)}50%{transform:translate(-140px,0px)}52%{transform:translate(-140px,20px)}56%{transform:translate(-180px,20px)}69%{transform:translate(-180px,20px)}75%{transform:translate(-140px,20px)}78%{transform:translate(-140px,0px)}99%{transform:translate(0px,0px)}100%{transform:translate(0px,0px)}}
+.look{animation:turn 10s linear infinite}
+@keyframes turn{0%,21%,67%,100%{transform:scaleX(1)}22%,66%{transform:scaleX(-1)}}
+.hunter{animation:hunt 10s ease-in-out infinite}
+@keyframes hunt{0%,7%,100%{transform:translate(24px,18px)}23%{transform:translate(1px,0)}31%{transform:translate(-33px,0)}41%{transform:translate(-56px,60px)}54%,60%{transform:translate(-108px,60px)}78%,87%{transform:translate(7px,60px)}}
+.pelt{animation:seek 10s linear infinite}
+@keyframes seek{0%,56%,92%,100%{transform:scaleX(1)}57%,91%{transform:scaleX(-1)}}
+.bob{animation:bounce .2s ease-in-out infinite alternate}
+.front,.back{animation:step .15s ease-in-out infinite alternate}
+.back{animation-direction:alternate-reverse}
+@keyframes bounce{to{transform:translateY(-2px) rotate(3deg)}}
+@keyframes step{from{transform:rotate(-19deg)}to{transform:rotate(21deg)}}
+.blade{animation:blade 1.6s ease-in-out infinite alternate}
+@keyframes blade{from{transform:skewX(-11deg)}to{transform:skewX(12deg)}}
+.escape{animation:flee 10s linear infinite;opacity:0}
+@keyframes flee{0%,24%,65%,100%{opacity:0}26%,56%{opacity:1}}
+.find{animation:graze 10s linear infinite}
+@keyframes graze{0%,21%,72%,100%{opacity:1}23%,69%{opacity:0}}
+.march{stroke-dasharray:3 7;animation:trail .5s linear infinite}
+@keyframes trail{to{stroke-dashoffset:-10}}
+.reversed{animation-direction:reverse}
+.ping{animation:ping 10s ease-out infinite;opacity:0}
+@keyframes ping{0%,17%,29%,100%{opacity:0}19%,26%{opacity:1}}
+.smoke{animation:smoke 2.8s linear infinite}
+@keyframes smoke{from{transform:translate(0,0);opacity:.85}to{transform:translate(-9px,-21px);opacity:0}}
+.c0{opacity:.52;animation:expand0 10s ease-out infinite}
+@keyframes expand0{3%,7%{opacity:0}3.5%{opacity:1}23%,59%,74.5%,100%{opacity:0}23.5%,75%{opacity:1}42%,86%{opacity:.52}}
+.c1{opacity:.52;animation:expand1 10s ease-out infinite}
+@keyframes expand1{2%,7%{opacity:0}2.5%{opacity:1}24.1%,59%,73.4%,100%{opacity:0}24.6%,73.9%{opacity:1}42%,86%{opacity:.52}}
+.c2{opacity:.52;animation:expand2 10s ease-out infinite}
+@keyframes expand2{1%,7%{opacity:0}1.5%{opacity:1}25.2%,59%,72.3%,100%{opacity:0}25.7%,72.8%{opacity:1}42%,86%{opacity:.52}}
+.c3{opacity:.52;animation:expand3 10s ease-out infinite}
+@keyframes expand3{0%,7%{opacity:0}0.5%{opacity:1}26.3%,59%,71.2%,100%{opacity:0}26.8%,71.7%{opacity:1}42%,86%{opacity:.52}}
+.c4{opacity:.52;animation:expand4 10s ease-out infinite}
+@keyframes expand4{0%{opacity:0}27.4%,59%,70.1%,100%{opacity:0}27.9%,70.6%{opacity:1}42%,86%{opacity:.52}}
+.c5{opacity:.52;animation:expand5 10s ease-out infinite}
+@keyframes expand5{0%{opacity:0}28.5%,59%,69%,100%{opacity:0}29%,69.5%{opacity:1}42%,86%{opacity:.52}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs>
+<g id="fir">
+ <ellipse cy="1" rx="11" ry="3" fill="#243f30" opacity=".22"/>
+ <path d="M-2-8H2V1H-2Z" fill="#815331"/>
+ <path d="M0-28-7-17H-4L-10-10H-6L-12-3H-5V-1H6V-3H12L6-10H9L4-17H7Z" fill="#335b42" stroke="#264838" stroke-width="1.25" stroke-linejoin="round"/>
+ <path d="M0-26-6-17H-3L-9-10H-5L-10-4H-3L2-10H0L3-16H0L2-20Z" fill="#6ba35c"/>
+ <path d="M0-26-6-17H-3L-1-20ZM-4-15-9-10H-6L-2-15Z" fill="#c6da73"/>
+</g>
+<g id="rock">
+ <path d="M-13 3-10-7-3-12H5L12-5 14 4 8 9H-9Z" fill="#485b52" stroke="#33473f" stroke-width="1.5" stroke-linejoin="round"/>
+ <path d="M-12 2-9-7-3-11H5L8-7 1-3-4 4Z" fill="#c1c6a9"/>
+ <path d="M-11 3-4 2 2-4 8-7 11 1 4 2 1 6-7 7Z" fill="#7e907f"/>
+ <path d="M-9-7-4-12H6L8-9H0L-3-6Z" fill="#8aae5a"/>
+</g>
+<g id="leaf">
+ <path d="M-7 0-9-7-4-5-3-11 1-6 7-10 5-4 9-5 6 0Z" fill="#599057"/>
+ <path d="M-6-1-8-5-4-3-3-9 0-4 5-8 1-1Z" fill="#b8db6c"/>
+</g>
+<g id="home">
+ <ellipse rx="23" ry="4" fill="#314835" opacity=".25"/>
+ <path d="M-17-21 -2-33 14-21V0H-17Z" fill="#f3d9a1" stroke="#603b2c" stroke-width="2"/>
+ <path d="M-15-19H13V-13H-15ZM-15-6H14V-2H-15Z" fill="#d5aa64"/>
+ <path d="M8-30V-41H14V-23" fill="#936140" stroke="#693e2f" stroke-width="2"/>
+ <path d="M-23-18-6-35H5L22-18H-11L-13-15H-22Z" fill="#d56636" stroke="#723429" stroke-width="1.8"/>
+ <path d="M-22-17-5-35H4L8-31H-3L-17-17Z" fill="#ffc16b"/>
+ <path d="M-12-22H14M-7-27H10" stroke="#9e462b" stroke-width="2"/>
+ <path d="M-10 0V-12H0V0M5-11H10V-6H5Z" fill="#48382a" stroke="#7b5736" stroke-width="1.8"/>
+ <path d="M6-9H9" stroke="#ffd175" stroke-width="2"/>
+</g>
+<pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M8 10H12M10 8V12" stroke="#71966a" stroke-width="1.25" opacity=".45"/></pattern>
+<path id="route" d="M270 50H230V110H90V130H50"/>
+<g id="checked"><rect x="-7" y="-7" width="14" height="14" fill="#80ae55" fill-opacity=".29" stroke="#78b74b" stroke-width="1" rx="2"/><circle r="2" fill="#8cba5e"/></g>
+<g id="scout"><use xlink:href="#checked" x="-20"/><use xlink:href="#checked" x="20"/></g>
+<g id="wool">
+ <path d="M-13 4Q-20 1-15-6Q-15-12-8-12Q-2-18 4-13Q11-14 12-6L9 5Q6 10-1 7Q-8 11-13 4Z" fill="#fff5ce" stroke="#394a37" stroke-width="2.4"/>
+ <path d="M-14-1Q-10 6-5 2Q-1 7 4 2L8 4Q6 8 0 6Q-9 9-14-1Z" fill="#ddbf86"/>
+ <path d="M4-7Q13-13 16-6L19-1Q19 5 12 5Q6 5 6 0L1-5Z" fill="#283d38" stroke="#fff1ce" stroke-width="1"/>
+ <circle cx="13" cy="-4" r="1.65" fill="#fff3d3"/>
+ <path d="M6-9Q8-14 13-10" stroke="#f7db97" stroke-width="3" stroke-linecap="round"/>
+</g>
+<g id="wolf">
+ <path d="M-22-2-16-6-15-16-8-10-4-14-2-8 7-7 14-2 23-10 21-1 16 3 8 4-2 4-10 3-16 4Z" fill="#ad5738" stroke="#592f2a" stroke-width="2" stroke-linejoin="round"/>
+ <path d="M-19-2-15-5-14-13-9-8-5-10-5-7 2-5-7-5-10 0Z" fill="#f09643"/>
+ <path d="M-20 0-12-1-4-5-8 4-13 3-17 4ZM19-6 23-10 21-3Z" fill="#ffe4ae"/>
+ <path d="M-14-6-10-4" stroke="#2b2223" stroke-width="2.4"/>
+ <circle cx="-21" cy="-2" r="2" fill="#372b28"/>
+</g>
+</defs>
+<path fill="url(#grid)" d="M0 10H360V170H0Z"/>
+<g><g transform="translate(35 63) scale(1.3)"><use xlink:href="#fir"/></g><g transform="translate(15 64) scale(0.78)"><use xlink:href="#fir"/></g><g transform="translate(53 63) scale(0.7)"><use xlink:href="#fir"/></g><g transform="translate(116 43) scale(1.25)"><use xlink:href="#fir"/></g><g transform="translate(101 44) scale(0.74)"><use xlink:href="#fir"/></g><g transform="translate(211 37) scale(0.9)"><use xlink:href="#fir"/></g><g transform="translate(226 37) scale(0.65)"><use xlink:href="#fir"/></g><g transform="translate(315 151) scale(1.35)"><use xlink:href="#fir"/></g><g transform="translate(294 156) scale(0.85)"><use xlink:href="#fir"/></g><g transform="translate(337 157) scale(0.9)"><use xlink:href="#fir"/></g><g transform="translate(124 164) scale(0.8)"><use xlink:href="#fir"/></g></g>
+<g><g transform="translate(77 26)"><use class="blade" xlink:href="#leaf"/></g><g transform="translate(135 81)"><use class="blade" xlink:href="#leaf"/></g><g transform="translate(65 75)"><use class="blade" xlink:href="#leaf"/></g><g transform="translate(127 139)"><use class="blade" xlink:href="#leaf"/></g><g transform="translate(89 161)"><use class="blade" xlink:href="#leaf"/></g><g transform="translate(277 152)"><use class="blade" xlink:href="#leaf"/></g><g transform="translate(244 136)"><use class="blade" xlink:href="#leaf"/></g><g transform="translate(226 159)"><use class="blade" xlink:href="#leaf"/></g><g transform="translate(304 92)"><use class="blade" xlink:href="#leaf"/></g><g transform="translate(332 37)"><use class="blade" xlink:href="#leaf"/></g><g transform="translate(16 151)"><use class="blade" xlink:href="#leaf"/></g><g transform="translate(278 24)"><use class="blade" xlink:href="#leaf"/></g></g>
+<g transform="translate(170 0)"><g transform="translate(0 18) scale(1.1)"><use xlink:href="#rock"/></g><g transform="translate(4 35) scale(0.95)"><use xlink:href="#rock"/></g><g transform="translate(-2 49) scale(1.35)"><use xlink:href="#rock"/></g><g transform="translate(4 66) scale(1.05)"><use xlink:href="#rock"/></g><g transform="translate(0 82) scale(1.15)"><use xlink:href="#rock"/></g><g transform="translate(-3 139) scale(1.22)"><use xlink:href="#rock"/></g><g transform="translate(2 158) scale(1.1)"><use xlink:href="#rock"/></g></g>
+<g transform="translate(30 123)"><use xlink:href="#home"/><circle class="smoke" cx="11" cy="-45" r="3" fill="#9fbb9f"/></g>
+<g transform="translate(281 55) scale(1.7)"><use class="blade" xlink:href="#leaf"/></g>
+<g><use class="c0" xlink:href="#checked" x="270" y="50"/><use class="c0" xlink:href="#checked" x="250" y="50"/><use class="c0" xlink:href="#checked" x="230" y="50"/><use class="c0" xlink:href="#checked" x="210" y="50"/><use class="c1" xlink:href="#checked" x="190" y="50"/><use class="c1" xlink:href="#checked" x="190" y="70"/><use class="c1" xlink:href="#checked" x="210" y="70"/><use class="c1" xlink:href="#checked" x="230" y="70"/><use class="c2" xlink:href="#checked" x="250" y="70"/><use class="c2" xlink:href="#checked" x="190" y="90"/><use class="c2" xlink:href="#checked" x="210" y="90"/><use class="c2" xlink:href="#checked" x="230" y="90"/><use class="c3" xlink:href="#checked" x="210" y="110"/><use class="c3" xlink:href="#checked" x="230" y="110"/><use class="c3" xlink:href="#checked" x="190" y="110"/><use class="c3" xlink:href="#checked" x="170" y="110"/><use class="c4" xlink:href="#checked" x="150" y="110"/><use class="c4" xlink:href="#checked" x="130" y="110"/><use class="c4" xlink:href="#checked" x="110" y="110"/><use class="c4" xlink:href="#checked" x="90" y="110"/><use class="c5" xlink:href="#checked" x="90" y="130"/><use class="c5" xlink:href="#checked" x="70" y="130"/><use class="c5" xlink:href="#checked" x="50" y="130"/></g>
+<g stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round">
+ <g class="find"><use xlink:href="#route" stroke="#477752"/><use xlink:href="#route" stroke="#c5ef79" class="march reversed"/><circle cx="278" cy="50" r="19" stroke="#8fc74b" stroke-width="1.8" stroke-dasharray="11 4"/></g>
+ <g class="escape"><use xlink:href="#route" stroke="#ac572d"/><use xlink:href="#route" stroke="#ffd183" class="march"/><circle cx="42" cy="128" r="23" stroke="#e7893c" stroke-width="2"/></g>
+ <g stroke="#ed763d" class="ping"><path d="M268 27V18M277 29 282 21M259 29 254 22"/></g>
+</g>
+<g transform="translate(312 50)"><g class="hunter"><ellipse cy="11" rx="19" ry="3" fill="#455844" opacity=".38"/><g class="pelt">
+ <path d="M-9 1-12 10" stroke="#85432b" stroke-width="4" class="front"/><path d="M7 1 11 10" stroke="#85432b" stroke-width="4" class="back"/>
+ <use xlink:href="#wolf" class="bob"/>
+</g></g></g>
+<g transform="translate(230 110)"><g class="runner"><ellipse cy="11" rx="15" ry="3" fill="#455844" opacity=".34"/><g class="look">
+ <path d="M-8 3-9 11" stroke="#3b4937" stroke-width="4" class="front"/><path d="M5 3 7 11" stroke="#3b4937" stroke-width="4" class="back"/>
+ <use class="bob" xlink:href="#wool"/>
+</g></g></g>
 </svg>
