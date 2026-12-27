@@ -1,19 +1,21 @@
-## Zhehan Hu · 胡哲瀚
+[![Zhehan Hu · 胡哲瀚 — Game design, graphics and interaction. A fox runs beneath my wireframe portrait.](./zhehan.gif)](https://siempre-2004.github.io/)
 
-I studied game design at Uppsala University. For [one of our stealth games](https://siempre-2004.github.io/projects/arcade.html), we built a fishing rod and used a color sensor to tell what the player had picked up.
+<p align="center">
+  <a href="https://siempre-2004.github.io/"><b>Portfolio</b></a>&nbsp;&nbsp; · &nbsp;&nbsp;<a href="https://siempre-2004.github.io/projects/arcade.html">Arcade controllers</a>&nbsp;&nbsp; · &nbsp;&nbsp;<a href="https://github.com/siempre-2004/curve-guided-mesh-editing">Mesh editing</a>
+</p>
 
-### Try these in your browser
+### Three small experiments in C++ & raylib
 
-| Experiment | What to look for | C++ & raylib |
-| --- | --- | --- |
-| [AI Prairie](https://siempre-2004.github.io/projects/ai-prairie.html) | Click **Bring wolf closer** while the sheep is on its way to the grass. Watch the route change. | [Change the meadow](https://github.com/siempre-2004/EcoSystem_VisualStudio#what-if-the-sheep-started-with-more-grass) |
-| [Polygon collisions](https://siempre-2004.github.io/projects/mini-games.html) | The boxes overlap, but the diamonds don't. Move B left until both tests agree. | [Try squares](https://github.com/siempre-2004/PolyCollision_VisualStudio#start-with-squares) |
-| [SkyTiles](https://siempre-2004.github.io/projects/skytiles.html#tile-lab) | Switch maps and see how little of a million-tile world fits on screen. | [Slow the camera](https://github.com/siempre-2004/SkyTiles_VisualStudio#a-slower-camera) |
+[**AI Prairie**](https://siempre-2004.github.io/projects/ai-prairie.html) · Move the wolf closer as the sheep heads for grass. [Change the meadow](https://github.com/siempre-2004/EcoSystem_VisualStudio#what-if-the-sheep-started-with-more-grass)
+
+[**Polygon collisions**](https://siempre-2004.github.io/projects/mini-games.html) · The boxes overlap. Do the diamonds? [Try squares](https://github.com/siempre-2004/PolyCollision_VisualStudio#start-with-squares)
+
+[**SkyTiles**](https://siempre-2004.github.io/projects/skytiles.html#tile-lab) · How much of a million-tile map fits on screen? [Slow the camera](https://github.com/siempre-2004/SkyTiles_VisualStudio#a-slower-camera)
 
 ### 东京梦华录 · The Dream of Dongjing
 
-I’m building the northern approach to Kaifeng in Unreal Engine. From the bridge, can you tell where to ride? Up close, is there room to turn a horse?
+*Four people sat down to eat at Fengle Tavern. Why does the bill say eight?*
 
-[![Riding toward the north gate of Bianjing](https://raw.githubusercontent.com/siempre-2004/dongjing-devlog/main/assets/ride-to-gate.webp)](https://siempre-2004.github.io/dongjing-devlog/en.html)
+[![Bianjing, 1119 · Pencil study of the main street leading to the city gate](./bianjing-study.webp)](https://siempre-2004.github.io/#in-progress)
 
-[Development journal](https://siempre-2004.github.io/dongjing-devlog/en.html) · [中文手记](https://siempre-2004.github.io/dongjing-devlog/) · [Portfolio](https://siempre-2004.github.io/) · [Mesh editing in Python](https://github.com/siempre-2004/curve-guided-mesh-editing)
+<sub>汴京 · Bianjing, 1119 &nbsp; / &nbsp; Pencil study</sub> &nbsp;&nbsp; [Development journal](https://siempre-2004.github.io/dongjing-devlog/en.html) · [中文手记](https://siempre-2004.github.io/dongjing-devlog/)
