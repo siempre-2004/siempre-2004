@@ -6,9 +6,33 @@ I studied game design and programming at Uppsala University. These days I’m bu
 
 Lately, a lot of level design has meant riding the same horse around the same corner to see how much room it needs.
 
-[Portfolio](https://siempre-2004.github.io/) &nbsp; · &nbsp; [Games you can play](https://siempre-2004.github.io/#game-lab) &nbsp; · &nbsp; [The fishing rod we built](https://siempre-2004.github.io/projects/arcade.html)
+[Portfolio](https://siempre-2004.github.io/) &nbsp; · &nbsp; [Gameplay clips](https://siempre-2004.github.io/#featured-games) &nbsp; · &nbsp; [C++ experiments](https://siempre-2004.github.io/#game-lab) &nbsp; · &nbsp; [The fishing rod we built](https://siempre-2004.github.io/projects/arcade.html)
 
 <img src="./trail.svg" width="100%" alt="">
+
+<a href="https://siempre-2004.github.io/projects/echoes-of-silence.html#cabinet"><img align="right" width="42%" src="./echoes.svg" alt="Letters tumble through the sunlit corridor. Open the story cabinet."></a>
+
+### Echoes of Silence
+
+We watched players walk right past a letter on the floor. We moved it under a lamp. Then I had to get them from a story about a gramophone to one particular drawer out of sixteen.
+
+I wrote the letters and the piano score, and built some of the interactions in Unreal Blueprints.
+
+[Open the drawers](https://siempre-2004.github.io/projects/echoes-of-silence.html#cabinet) · [Watch the game](https://siempre-2004.github.io/projects/echoes-of-silence.html#demo) · [Blueprints](https://github.com/siempre-2004/IntraMentem)
+
+<br clear="both">
+
+<a href="https://siempre-2004.github.io/projects/limbo.html#maze"><img align="right" width="42%" src="./limbo.svg" alt="Four red nesting dolls lead to a family silhouette beyond the gate. Walk the golden maze."></a>
+
+### Limbo &nbsp; 边缘世界
+
+You can see the red doll from the first platform. Then the platform moves. I wanted you to know where you were going even when you had no idea how to get there.
+
+I connected three areas in Unity and wrote the C# that keeps track of the four dolls you bring back to the gate.
+
+[Walk the maze](https://siempre-2004.github.io/projects/limbo.html#maze) · [Watch all three levels](https://siempre-2004.github.io/projects/limbo.html#demo) · [Door trigger in C#](https://github.com/siempre-2004/Limbo/blob/main/DoorTrigger.cs#L17-L75)
+
+<br clear="both">
 
 <a href="https://siempre-2004.github.io/projects/mesh-editing.html"><img align="right" width="39%" src="./mesh.svg" alt="The mesh follows a guide as it changes from a ridge to a wave."></a>
 
