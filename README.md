@@ -24,13 +24,13 @@ I wrote the letters and the piano score, and built some of the interactions in U
 
 <a href="https://siempre-2004.github.io/projects/limbo.html#maze"><img align="right" width="42%" src="./limbo.svg" alt="Four red nesting dolls lead to a family silhouette beyond the gate. Walk the golden maze."></a>
 
-### Limbo &nbsp; 边缘世界
+### Limbo · Vespers &nbsp; 晚祷
 
-You can see the red doll from the first platform. Then the platform moves. I wanted you to know where you were going even when you had no idea how to get there.
+In our first build, four red dolls opened a gate. In *Vespers*, each one opens a page of Jakob’s family album. He remembers waiting for his father to put down the shop ledger. Now it’s his son waiting.
 
-I connected three areas in Unity and wrote the C# that keeps track of the four dolls you bring back to the gate.
+I tied the sound of Jakob’s boots to how far he actually walks. Hold W against a wall and his footsteps stop.
 
-[Walk the maze](https://siempre-2004.github.io/projects/limbo.html#maze) · [Watch all three levels](https://siempre-2004.github.io/projects/limbo.html#demo) · [Door trigger in C#](https://github.com/siempre-2004/Limbo/blob/main/DoorTrigger.cs#L17-L75)
+[Find the memories in the old maze](https://siempre-2004.github.io/projects/limbo.html#maze) · [Vespers on itch.io](https://zhehan-hu.itch.io/limbo) · [Original gate script in C#](https://github.com/siempre-2004/Limbo/blob/main/DoorTrigger.cs#L17-L75)
 
 <br clear="both">
 
